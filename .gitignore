@@ -1,0 +1,22 @@
+# Entornos virtuales
+venv/
+env/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos de configuración local
+*.sqlite3
+*.log
+*.env
+
+# Archivos de Django
+/static/
+media/
+
+# Archivos de VSCode o PyCharm
+.vscode/
+.idea/
